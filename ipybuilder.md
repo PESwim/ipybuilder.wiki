@@ -8,7 +8,7 @@ The ipybuilder site has verbose output to help you and documentation to show wha
 See the Examples run through.  Basically once you compile a Python module then you are working 
 with IronPython, which is not fully compatible with all third-party python imports so take care.
 
--hdunn 4, 24 2018 
+-hdunn April 24, 2018 
 
 Please help this alpha version.[source](https://github.com/PESwim/ipybuilder/)
 
