@@ -11,3 +11,5 @@ with IronPython, which is not fully compatible with all third-party python impor
 -hdunn 4, 24 2018 
 
 Please help this alpha version.[source](https://github.com/PESwim/ipybuilder/)
+
+Not Endorsed by C#.Net, IronPython, or Python
